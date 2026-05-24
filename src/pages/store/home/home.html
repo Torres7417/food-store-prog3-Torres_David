@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+  <title>Food Store - Catálogo de Productos</title>
+  <link rel="stylesheet" href="home.css">
+</head>
+<body>
+  <header class="header">
+    <div class="header-content">
+      <div class="logo">
+        <h1>🍔 Food Store</h1>
+        <p>Tu tienda de comida favorita</p>
+      </div>
+      <nav class="nav">
+        <a href="home.html" class="nav-link">Inicio</a>
+        <a href="../cart/cart.html" class="nav-link cart-icon">
+          🛒 Carrito
+          <span class="cart-count">0</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="main-container">
+    <aside class="sidebar">
+      <div class="search-box">
+        <h3>🔍 Buscar</h3>
+        <input type="text" id="search-input" placeholder="Buscar productos...">
+      </div>
+      <div class="categories">
+        <h3>📂 Categorías</h3>
+        <ul class="category-list">
+          <!-- Aqui cargan las categorías -->
+        </ul>
+      </div>
+    </aside>
+
+    <main class="products-section">
+      <div class="products-header">
+        <h2>Nuestros Productos</h2>
+        <span class="products-count">Cargando productos...</span>
+      </div>
+      <div class="products-grid">
+        <!-- Aqui cargan los productos -->
+      </div>
+    </main>
+  </div>
+
+  <script type="module" src="home.ts"></script>
+</body>
+</html>

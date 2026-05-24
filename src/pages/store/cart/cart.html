@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Food Store - Mi Carrito</title>
+  <link rel="stylesheet" href="cart.css">
+</head>
+<body>
+  <header class="header">
+    <div class="header-content">
+      <div class="logo">
+        <h1>🍔 Food Store</h1>
+        <p>Tu tienda de comida favorita</p>
+      </div>
+      <nav class="nav">
+        <a href="../home/home.html" class="nav-link">Inicio</a>
+        <a href="cart.html" class="nav-link cart-icon">
+          🛒 Carrito
+          <span class="cart-count">0</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="cart-container">
+    <div class="cart-header">
+      <h1>Mi Carrito de Compras</h1>
+      <button id="clear-cart-btn" class="clear-cart-btn">Vaciar Carrito</button>
+    </div>
+    
+    <div id="cart-content">
+      <!-- El carrito cargará aqui -->
+    </div>
+    
+    <a href="../home/home.html" class="back-link">← Seguir comprando</a>
+  </div>
+
+  <script type="module" src="cart.ts"></script>
+</body>
+</html>
